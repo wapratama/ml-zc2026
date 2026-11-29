@@ -14,8 +14,8 @@ This repository is my learning journey, code, engineering notes, homeworks, and 
 * Module 4: Evaluation Metrics for Classification - **DONE** -  [Solution](homework/code/homework-04.ipynb).
 * Module 5: Deploying Machine Learning Models  - **DONE** -  [Solution](homework-05/homework-05.md).
 * Module 6: Decision Trees and Ensemble Learning - **DONE** -  [Solution](homework/code/homework-06.ipynb).
-* Midterm Project - **OPEN** (Deadline 17 November 2026 (Tue), 06:00 WIB).
-* Module 8: Neural Networks and Deep Learning - **OPEN - ON PROGRESS** (Deadline 1 December 2026 (Tue), 06:00 WIB).
+* Midterm Project - **DONE** -  [Solution](https://github.com/wapratama/ZC2026-well-log-litho-classifier).
+* Module 8: Neural Networks and Deep Learning - **DONE** -  [Solution](homework-08/homework-08_colabCPU.ipynb).
 * Module 9: Serverless Deep Learning - **OPEN - ON PROGRESS** (Deadline 8 December 2026 (Tue), 06:00 WIB).
 * Module 10: Kubernetes and TensorFlow Serving - **OPEN - ON PROGRESS** (Deadline 15 December 2026 (Tue), 06:00 WIB).
 
