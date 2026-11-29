@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=vM3SqPNlStE&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=12"
+video_duration_seconds: 336
 prev_url: ../01-intro/10-summary.md
 next_url: 02-data-preparation.md
 ---
@@ -95,3 +96,7 @@ kaggle competition](https://www.kaggle.com/CooperUnion/cardataset).
 * Using the model 
 
 The code and dataset are available at this [link](https://github.com/alexeygrigorev/mlbookcamp-code/tree/master/chapter-02-car-price). 
+
+<!-- nav:start -->
+[← Previous: Summary](../01-intro/10-summary.md) · [Next: Data preparation →](02-data-preparation.md)
+<!-- nav:end -->

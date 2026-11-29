@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=hx6nak-Y11g&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=18"
+video_duration_seconds: 985
 code:
   - label: "notebook.ipynb"
     path: "notebook.ipynb"
@@ -222,6 +223,6 @@ Where:
 
 $X^TX$ is the Gram Matrix
 
-
-
-
+<!-- nav:start -->
+[← Previous: Linear regression: vector form](06-linear-regression-vector.md) · [Next: Baseline model for car price prediction project →](08-baseline-model.md)
+<!-- nav:end -->

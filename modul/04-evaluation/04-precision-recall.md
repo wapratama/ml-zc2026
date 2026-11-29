@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=gRLP_mlglMM&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 879
 code:
   - label: "notebook.ipynb"
     path: "notebook.ipynb"
@@ -83,3 +84,7 @@ $$R = \cfrac{TP}{TP + FN}$$
 - Precision : From the `pre`dicted positives, how many we predicted right. See how the word `pre`cision is similar to the word `pre`diction? 
 
 - Recall : From the `real` positives, how many we predicted right. See how the word `re`c`al`l is similar to the word `real`?
+
+<!-- nav:start -->
+[← Previous: Confusion table](03-confusion-table.md) · [Next: ROC Curves →](05-roc.md)
+<!-- nav:end -->

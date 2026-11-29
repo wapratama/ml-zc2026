@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=KT--uIJozes&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=26
+video_duration_seconds: 604
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -203,3 +204,6 @@ After finding the best model and its parameters, it was trained with training an
 
 Finally, the final model was used to predict the price of new cars. 
 
+<!-- nav:start -->
+[← Previous: Tuning the model](14-tuning-model.md) · [Next: Car price prediction project summary →](16-summary.md)
+<!-- nav:end -->

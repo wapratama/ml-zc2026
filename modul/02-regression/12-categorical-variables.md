@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=sGLAToAAMa4&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=23
+video_duration_seconds: 965
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -212,3 +213,7 @@ This transformation from categorical to numerical variables is known as One-Hot 
 
 This way of encoding categorical features is called "one-hot encoding".
 We'll learn more about it in Session 3. 
+
+<!-- nav:start -->
+[← Previous: Feature engineering](11-feature-engineering.md) · [Next: Regularization →](13-regularization.md)
+<!-- nav:end -->

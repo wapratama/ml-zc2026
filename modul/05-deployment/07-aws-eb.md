@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=HGPJ4ekhcLg&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR
+video_duration_seconds: 994
 prev_url: 06-docker.md
 next_url: 08-summary.md
 ---
@@ -181,3 +182,7 @@ web: gunicorn churn_serving:app
 
 I've put my heroku app files in this repository:
 https://github.com/amindadgar/customer-churn-app 
+
+<!-- nav:start -->
+[← Previous: Environment management: Docker](06-docker.md) · [Next: Summary →](08-summary.md)
+<!-- nav:end -->

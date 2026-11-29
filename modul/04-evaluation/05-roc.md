@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=dnBZLk53sQI&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 2084
 code:
   - label: "notebook.ipynb"
     path: "notebook.ipynb"
@@ -210,3 +211,6 @@ We need to compare the ROC curves against a point of reference to evaluate its p
 * `np.repeat([x,y], [z,w])` - returns a numpy array with a z number of x values first, and then a w number of y values. 
 * `roc_curve(x, y)` - sklearn.metrics class for calculating the false positive rates, true positive rates, and thresholds, given a target x dataset and a predicted y dataset. 
 
+<!-- nav:start -->
+[← Previous: Precision and Recall](04-precision-recall.md) · [Next: ROC AUC →](06-auc.md)
+<!-- nav:end -->

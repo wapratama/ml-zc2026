@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=91ve3EJlHBc&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=24
+video_duration_seconds: 722
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -220,3 +221,7 @@ So if you're interested what it means, you can read here
 
 ### Ridge Regression
 The regularization technique used (adding a factor to the diagonals of Gram Matrix) in this lesson is Ridge Regression. Further explanations are available in this [DataTalks.Club article](https://datatalks.club/blog/regularization-in-regression.html).
+
+<!-- nav:start -->
+[← Previous: Categorical variables](12-categorical-variables.md) · [Next: Tuning the model →](14-tuning-model.md)
+<!-- nav:end -->

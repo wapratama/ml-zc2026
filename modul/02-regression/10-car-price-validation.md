@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=rawGPXg2ofE&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=21
+video_duration_seconds: 255
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -108,3 +109,6 @@ with [feature engineering](11-feature-engineering.md).
 Calculation of the RMSE on validation partition of the dataset of car price prediction. In this way, we have a metric to evaluate the model's 
 performance. 
 
+<!-- nav:start -->
+[← Previous: Root Mean Squared Error (RMSE)](09-rmse.md) · [Next: Feature engineering →](11-feature-engineering.md)
+<!-- nav:end -->

@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=Y-NGmnFpNuM&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR
+video_duration_seconds: 615
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -135,3 +136,7 @@ lesson.
 We trained the logistic regression model with the full training dataset (training + validation), considering numerical and categorical features. Thus, predictions were made on the test dataset, and we evaluated the model using the accuracy metric. 
 
 In this case, the predictions of validation and test were similar, which means that the model is working well.
+
+<!-- nav:start -->
+[← Previous: Model interpretation](11-log-reg-interpretation.md) · [Next: Summary →](13-summary.md)
+<!-- nav:end -->

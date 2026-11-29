@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=Qa0-jYtRdbY&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=7
+video_duration_seconds: 1309
 code:
   - label: Notebook
     path: notebooks/07-numpy.ipynb
@@ -474,3 +475,7 @@ std_deviation = arr.std()  # Standard deviation
 ```
 
 In conclusion, Numpy is an essential library for anyone working with numerical data in Python. It simplifies array creation, manipulation, and mathematical operations, making it a powerful tool for scientific computing and data analysis. With the basics covered in this article, you're well on your way to harnessing Numpy's capabilities.
+
+<!-- nav:start -->
+[← Previous: Setting up the Environment](06-environment.md) · [Next: Linear Algebra Refresher →](08-linear-algebra.md)
+<!-- nav:end -->

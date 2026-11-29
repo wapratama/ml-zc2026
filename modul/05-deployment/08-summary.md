@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=sSAqYSk7Br4&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR
+video_duration_seconds: 109
 prev_url: 07-aws-eb.md
 next_url: 09-explore-more.md
 ---
@@ -54,3 +55,7 @@ In this chapter we learned these topics:
 - How to deploy our code in a public web service and access it externally from outside a local computer.
 
 In the next chapter we will learn the algorithms such as Decision trees, Random forests and Gradient boosting as an alternative way of combining decision tress.
+
+<!-- nav:start -->
+[← Previous: Deployment to the cloud: AWS Elastic Beanstalk (optional)](07-aws-eb.md) · [Next: Explore more →](09-explore-more.md)
+<!-- nav:end -->

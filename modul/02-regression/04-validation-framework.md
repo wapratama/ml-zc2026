@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=ck0IfiPaQi0&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=15"
+video_duration_seconds: 1059
 code:
   - label: "notebook.ipynb"
     path: "notebook.ipynb"
@@ -216,3 +217,6 @@ In general, the dataset is splitted into three parts: training, validation, and 
 * `np.random.shuffle()` -> return a shuffled array
 * `np.random.seed()` -> set a seed for reproducibility
 
+<!-- nav:start -->
+[← Previous: Exploratory data analysis](03-eda.md) · [Next: Linear regression →](05-linear-regression-simple.md)
+<!-- nav:end -->

@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=mz1707QVxiY&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 778
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -192,3 +193,6 @@ Positive Correlation vs. Negative Correlation
 
 * `df[x].corrwith(y)` - returns the correlation between x and y series. This is a function from pandas.
 
+<!-- nav:start -->
+[← Previous: Feature importance: Mutual information](06-mutual-info.md) · [Next: One-hot encoding →](08-ohe.md)
+<!-- nav:end -->

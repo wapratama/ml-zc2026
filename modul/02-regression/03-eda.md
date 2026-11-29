@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=k6k8sQ0GhPM&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=14"
+video_duration_seconds: 1115
 code:
   - label: "notebook.ipynb"
     path: "notebook.ipynb"
@@ -260,3 +261,6 @@ before training a model we need to make sure we can validate it — see
 
 Long-tail distributions usually confuse the ML models, so the recommendation is to transform the target variable distribution to a normal one whenever possible. 
 
+<!-- nav:start -->
+[← Previous: Data preparation](02-data-preparation.md) · [Next: Setting up the validation framework →](04-validation-framework.md)
+<!-- nav:end -->

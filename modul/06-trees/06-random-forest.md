@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=FZhcmOfNNZE&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR
+video_duration_seconds: 1564
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -241,3 +242,7 @@ In random forests, the decision trees are trained independently to each other.
 
 - `from sklearn.ensemble import RandomForestClassifier`: random forest classifier from sklearn ensemble class.
 - `plt.plot(x, y)`: draw line plot for the values of y against x values.
+
+<!-- nav:start -->
+[← Previous: Decision trees parameter tuning](05-decision-tree-tuning.md) · [Next: Gradient boosting and XGBoost →](07-boosting.md)
+<!-- nav:end -->

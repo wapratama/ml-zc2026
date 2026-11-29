@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=tfuQdI3YO2c&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 711
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -249,3 +250,7 @@ In this section we clean and prepare the [dataset](https://github.com/gastonstat
 - Split the data in a two-step process which finally leads to the distribution of 60% train, 20% validation, and 20% test sets with random seed to `11`.
 - Prepare target variable `status` by converting it from categorical to binary, where 0 represents `ok` and 1 represents `default`.
 - Finally delete the target variable from the train/val/test dataframe.
+
+<!-- nav:start -->
+[← Previous: Credit risk scoring project](01-credit-risk.md) · [Next: Decision trees →](03-decision-trees.md)
+<!-- nav:end -->

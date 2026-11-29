@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=Crm_5n4mvmg&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=2
+video_duration_seconds: 577
 next_url: 02-ml-vs-rules.md
 ---
 # Introduction to Machine Learning
@@ -85,3 +86,7 @@ In summary, ML is a process of **extracting patterns from data**, which is of tw
 * target (property to predict for unseen objects). 
 
 Therefore, new feature values are presented to the model, and it makes **predictions** from the learned patterns.
+
+<!-- nav:start -->
+[Next: ML vs Rule-Based Systems →](02-ml-vs-rules.md)
+<!-- nav:end -->

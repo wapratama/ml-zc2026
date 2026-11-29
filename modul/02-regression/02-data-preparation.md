@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=Kd74oR4QWGM&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=13"
+video_duration_seconds: 566
 code:
   - label: "notebook.ipynb"
     path: "notebook.ipynb"
@@ -182,3 +183,6 @@ with [exploratory data analysis](03-eda.md).
 * `df.dtypes` -> retrieve data types of all features 
 * `df.index` -> retrieve indices of a dataframe
 
+<!-- nav:start -->
+[← Previous: Car price prediction project](01-car-price-intro.md) · [Next: Exploratory data analysis →](03-eda.md)
+<!-- nav:end -->

@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=XODz6LwKY7g&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 1753
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -239,3 +240,7 @@ composed of **nodes** (which contain conditions) and **branches** (which represe
 *   At a node, find the best split.
 *   Stop if max\_depth is reached.
 *   For each child node, if the node is sufficiently large and not pure, repeat the process from the beginning.
+
+<!-- nav:start -->
+[← Previous: Decision trees](03-decision-trees.md) · [Next: Decision trees parameter tuning →](05-decision-tree-tuning.md)
+<!-- nav:end -->

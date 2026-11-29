@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=0j3XK5PsnxA&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=9
+video_duration_seconds: 1714
 code:
   - label: Notebook
     path: notebooks/09-pandas.ipynb
@@ -492,3 +493,7 @@ That's it for this session. The next video is not a lesson - it's a summary of e
 
 - [Notebook](notebooks/09-pandas.ipynb)
 - [Pandas Cheat sheet](https://www.datacamp.com/community/blog/python-pandas-cheat-sheet)
+
+<!-- nav:start -->
+[← Previous: Linear Algebra Refresher](08-linear-algebra.md) · [Next: Summary →](10-summary.md)
+<!-- nav:end -->

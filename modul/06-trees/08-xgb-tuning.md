@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=VX6ftRzYROM&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR
+video_duration_seconds: 1116
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -259,3 +260,7 @@ for eta in etas:
     key = f'eta={eta}'
     scores[key] = df_results
 ```
+
+<!-- nav:start -->
+[← Previous: Gradient boosting and XGBoost](07-boosting.md) · [Next: Selecting the best model →](09-final-model.md)
+<!-- nav:end -->

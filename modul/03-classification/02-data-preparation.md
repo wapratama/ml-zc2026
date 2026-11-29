@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=VSGGU9gYvdg&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 536
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -224,3 +225,6 @@ This session covered data obtention and some procedures of data preparation.
 * `df.fillna()` - replace NAs with some value 
 * `(df.x == "yes").astype(int)` - convert x series of yes-no values to numerical values. 
 
+<!-- nav:start -->
+[← Previous: Churn prediction project](01-churn-project.md) · [Next: Setting up the validation framework →](03-validation.md)
+<!-- nav:end -->

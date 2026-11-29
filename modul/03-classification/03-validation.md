@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=_lwz34sOnSE&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 400
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -109,3 +110,6 @@ Splitting the dataset with **Scikit-Learn**.
 * `df.x.values` - extract the values from x series
 * `del df['x']` - delete x series from a dataframe 
 
+<!-- nav:start -->
+[← Previous: Data preparation](02-data-preparation.md) · [Next: EDA →](04-eda.md)
+<!-- nav:end -->

@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=Jt2dDLSlBng&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 1193
 code:
   - label: "notebook.ipynb"
     path: "notebook.ipynb"
@@ -146,3 +147,7 @@ The **accuracy** corresponds to the sum of TN and TP divided by the total of obs
 </table>
 
 * [Notes from Peter Ernicke](https://knowmledge.com/2023/10/04/ml-zoomcamp-2023-evaluation-metrics-for-classification-part-3/)
+
+<!-- nav:start -->
+[← Previous: Accuracy and dummy model](02-accuracy.md) · [Next: Precision and Recall →](04-precision-recall.md)
+<!-- nav:end -->

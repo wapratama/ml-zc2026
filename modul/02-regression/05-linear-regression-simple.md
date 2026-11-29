@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=Dn1eTQLsOdA&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=16"
+video_duration_seconds: 1150
 code:
   - label: "notebook.ipynb"
     path: "notebook.ipynb"
@@ -206,3 +207,6 @@ If we look at the $\displaystyle\sum_{j=1}^{n} w_j \cdot x_{ij}$ part in the abo
 
 We need to assure that the result is shown on the untransformed scale by using the inverse function `exp()`. 
 
+<!-- nav:start -->
+[← Previous: Setting up the validation framework](04-validation-framework.md) · [Next: Linear regression: vector form →](06-linear-regression-vector.md)
+<!-- nav:end -->

@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=fzdzPLlvs40&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 1088
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -247,3 +248,6 @@ that we need mutual information, which is the next unit.
 * `df.groupby('x').y.agg([mean()])` - returns a dataframe with mean of y series grouped by x series 
 * `display(x)` displays an output in the cell of a jupyter notebook. 
 
+<!-- nav:start -->
+[← Previous: EDA](04-eda.md) · [Next: Feature importance: Mutual information →](06-mutual-info.md)
+<!-- nav:end -->

@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=0LWoFtbzNUM&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=20"
+video_duration_seconds: 450
 code:
   - label: "notebook.ipynb"
     path: "notebook.ipynb"
@@ -140,4 +141,6 @@ $$RMSE = \sqrt{ \frac{1}{m} \sum_{i=1}^{m} {(g(x_i) - y_i)^2}}$$
 - $y_i$ is the actual value
 - $m$ is the number of observations in the dataset (i.e. cars)
 
-
+<!-- nav:start -->
+[← Previous: Baseline model for car price prediction project](08-baseline-model.md) · [Next: Computing RMSE on validation data →](10-car-price-validation.md)
+<!-- nav:end -->

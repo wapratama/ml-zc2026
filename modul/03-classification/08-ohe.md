@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=L-mjQFN5aR0&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR
+video_duration_seconds: 934
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -165,3 +166,6 @@ One-Hot Encoding allows encoding categorical variables in numerical ones. This m
 * `DictVectorizer().fit_transform(x)` - Scikit-Learn class for one-hot encoding by converting x dictionaries into a sparse matrix. It does not affect the numerical variables. 
 * `DictVectorizer().get_feature_names()` -  return the names of the columns in the sparse matrix.  
 
+<!-- nav:start -->
+[← Previous: Feature importance: Correlation](07-correlation.md) · [Next: Logistic regression →](09-logistic-regression.md)
+<!-- nav:end -->

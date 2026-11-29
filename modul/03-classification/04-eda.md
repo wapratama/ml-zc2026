@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=BNF1wjBwTQA&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR"
+video_duration_seconds: 441
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -173,3 +174,6 @@ The EDA for this project consisted of:
 * `round(x, y)` - round an x number with y decimal places
 * `df[x].nunique()` - returns the number of unique values in x series 
 
+<!-- nav:start -->
+[← Previous: Setting up the validation framework](03-validation.md) · [Next: Feature importance: Churn rate and risk ratio →](05-risk.md)
+<!-- nav:end -->

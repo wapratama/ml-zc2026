@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=lW-YVxPgzQw&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR&index=25
+video_duration_seconds: 196
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -81,3 +82,6 @@ what we will do in the [next unit](15-using-model.md).
 
 Tuning the model consisted of finding the best regularization hyperparameter value, using the validation partition of the dataset. The model was then trained with this regularization value. 
 
+<!-- nav:start -->
+[← Previous: Regularization](13-regularization.md) · [Next: Using the model →](15-using-model.md)
+<!-- nav:end -->

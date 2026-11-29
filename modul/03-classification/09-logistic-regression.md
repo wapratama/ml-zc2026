@@ -1,5 +1,6 @@
 ---
 video_url: https://www.youtube.com/watch?v=7KFE2ltnBAg&list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR
+video_duration_seconds: 572
 code:
   - label: Notebook
     path: notebook.ipynb
@@ -162,3 +163,6 @@ Logistic regression is similar to linear regression because both models take int
 
 In this way, the sigmoid function allows transforming a score into a probability. 
 
+<!-- nav:start -->
+[← Previous: One-hot encoding](08-ohe.md) · [Next: Training logistic regression with Scikit-Learn →](10-training-log-reg.md)
+<!-- nav:end -->
