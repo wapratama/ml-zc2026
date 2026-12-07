@@ -79,3 +79,6 @@ Thumbs.db
 **/.cursor/**
 **/.dlt/**
 **/.logs/**
+**.onnx
+**.onnx.data
+sample.jpeg
