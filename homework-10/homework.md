@@ -16,6 +16,10 @@ docker build -t zoomcamp-model:2026-hw10 .
 docker run --rm -p 9696:9696 zoomcamp-model:2026-hw10
 ```
 
+![LocalSetup_1](/homework-10/img/10_local_setup_1.png)
+
+![LocalSetup_2](/homework-10/img/10_local_setup_2.png)
+
 In another terminal, verify the API:
 
 ```bash
@@ -46,10 +50,6 @@ three decimal places. The grader accepts an absolute error of `0.005`.
 
 ### The answer - Q1
 
-![LocalSetup_1](/homework-10/img/10_local_setup_1.png)
-
-![LocalSetup_2](/homework-10/img/10_local_setup_2.png)
-
 ![Q1_Answer](/homework-10/img/10_q1_answer.png)
 
 ```bash
@@ -78,9 +78,7 @@ Record the output. Do not submit a version-specific multiple-choice answer.
 
 ![Q2_Answer](/homework-10/img/10_q2_answer.png)
 
-```powershell
-PS C:\WINDOWS\system32> kind --version
->> kubectl version --client
+```bash
 kind version 0.33.0
 Client Version: v1.34.1
 Kustomize Version: v5.7.1
@@ -95,6 +93,10 @@ unrelated local cluster:
 kind create cluster --name mlzoomcamp-2026
 kubectl cluster-info --context kind-mlzoomcamp-2026
 ```
+
+![Q3_setup1](/homework-10/img/10_q3_setup1.png)
+
+![Q3_setup2](/homework-10/img/10_q3_setup2.png)
 
 ## Question 3 — Kubernetes primitives
 
@@ -185,6 +187,12 @@ kubectl rollout status deployment/subscription --context kind-mlzoomcamp-2026
 kubectl get pods --context kind-mlzoomcamp-2026
 ```
 
+![Q6_setup1](/homework-10/img/10_q6_setup1.png)
+
+![Q6_setup2](/homework-10/img/10_q6_setup2.png)
+
+![Q6_setup3](/homework-10/img/10_q6_setup3.png)
+
 The deployment uses image `zoomcamp-model:2026-hw10`, listens on container port
 `9696`, and has a readiness probe on `/health`.
 
@@ -208,6 +216,8 @@ kubectl apply -f service.yaml --context kind-mlzoomcamp-2026
 kubectl get service subscription --context kind-mlzoomcamp-2026
 ```
 
+![Q7_setup1](/homework-10/img/10_q7_setup1.png)
+
 The service deliberately uses `ClusterIP`, which works on every kind install;
 we will access it with port forwarding rather than relying on a cloud
 `LoadBalancer` implementation.
@@ -229,10 +239,17 @@ python ../05-deployment/q6_test.py # or use your own homework directory
 
 The probability should match Question 1 within `0.005`.
 
+![Q7_setup2](/homework-10/img/10_q7_setup2.png)
+
+![Q7_setup3](/homework-10/img/10_q7_setup3.png)
+
 ### The answer - Q7
 **Explanation**:
 * **How selectors work**: A Kubernetes `Service` uses `spec.selector` to find pods with matching `metadata.labels`—here, `app: subscription` connects `service/subscription` to the pods created by `deployment/subscription`.
 * **Why** **ClusterIP** **\+** **port-forward** **?** `service.yaml` deliberately uses `ClusterIP` rather than `LoadBalancer`, because a `LoadBalancer` stays `<pending>` on `kind` without extra tooling like MetalLB or a cloud provider.
+* The selector value is declared in `service.yaml` on **line 8**.
+
+![Q7_Answer](/homework-10/img/10_q7_answer.png)
 
 ## Autoscaling
 
@@ -265,9 +282,11 @@ graded.
 
 ### The answer - Q8
 **Explanation**:
-   * The supplied `hpa.yaml` uses the `autoscaling/v2` API and sets a fixed scaling range of **1 to 3 replicas**.
-   * **Why might CPU show** **`<unknown>`** **?** An HPA needs `metrics-server` installed in the cluster to read pod CPU usage. If `metrics-server` is not installed in your `kind` cluster, `kubectl get hpa` shows **`<unknown>`** for CPU.
-   * The `maxReplicas` is declared in `hpa.yaml` on **line 11**.
+* The supplied `hpa.yaml` uses the `autoscaling/v2` API and sets a fixed scaling range of **1 to 3 replicas**.
+* **Why might CPU show** **`<unknown>`** **?** An HPA needs `metrics-server` installed in the cluster to read pod CPU usage. If `metrics-server` is not installed in your `kind` cluster, `kubectl get hpa` shows **`<unknown>`** for CPU.
+* The `maxReplicas` is declared in `hpa.yaml` on **line 11**.
+
+![Q8_Answer](/homework-10/img/10_q8_answer.png)
 
 ## Clean up
 
@@ -276,6 +295,8 @@ When finished:
 ```bash
 kind delete cluster --name mlzoomcamp-2026
 ```
+
+![CleanUp](/homework-10/img/10_x_cleanup.png)
 
 ## Complete Homework 10 Answers
 
@@ -292,3 +313,4 @@ kind delete cluster --name mlzoomcamp-2026
 * Q6: **`9696`**
 * Q7: **`app: subscription`**
 * Q8: **`3`**
+---
