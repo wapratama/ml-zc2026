@@ -17,12 +17,12 @@ This repository is my learning journey, code, engineering notes, homeworks, and 
 * Midterm Project - **DONE** -  [Solution](https://github.com/wapratama/ZC2026-well-log-litho-classifier).
 * Module 8: Neural Networks and Deep Learning - **DONE** -  [Solution](homework-08/homework-08_colabCPU.ipynb).
 * Module 9: Serverless Deep Learning - **DONE** -  [Solution](homework-09/homework.md).
-* Module 10: Kubernetes and TensorFlow Serving - **OPEN - ON PROGRESS** (Deadline 15 December 2026 (Tue), 06:00 WIB).
+* Module 10: Kubernetes and TensorFlow Serving - **DONE** -  [Solution](homework-10/homework.md).
 
 ## Capstone Project
 
-* Capstone Project 1  - **NOT STARTED** (Deadline 5 January 2027 (Tue), 06:00 WIB).
-* Capstone Project 2  - **NOT STARTED** (Deadline 19 January 2027 (Tue), 06:00 WIB).
+* Capstone Project 1  - **ON PROGRESS** (Deadline 5 January 2027 (Tue), 06:00 WIB).
+* Capstone Project 2  - **ON PROGRESS** (Deadline 19 January 2027 (Tue), 06:00 WIB).
 
 ## Acknowledgement
 
